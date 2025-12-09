@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "648259041967",
+    "project_id": "spotwise-80161",
+    "storage_bucket": "spotwise-80161.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648259041967:android:de2ea2b7fd7e0c5ccef25a",
+        "android_client_info": {
+          "package_name": "spotwise.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAP_FFqhUtRrEU7WTc5MjD5ELfMU_BTRWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

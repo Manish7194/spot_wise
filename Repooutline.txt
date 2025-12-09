@@ -1,0 +1,58 @@
+parking_app/
+│
+├── lib/
+│   ├── main.dart
+│   ├── app/
+│   │   ├── app.dart
+│   │   └── app_theme.dart
+│   │
+│   ├── models/
+│   │   ├── user_model.dart
+│   │   ├── parking_spot_model.dart
+│   │   ├── reservation_model.dart
+│   │   └── location_model.dart
+│   │
+│   ├── services/
+│   │   ├── authentication_service.dart
+│   │   ├── maps_service.dart
+│   │   ├── parking_service.dart
+│   │   ├── location_service.dart
+│   │   └── reservation_service.dart
+│   │
+│   ├── providers/
+│   │   ├── user_provider.dart
+│   │   ├── parking_provider.dart
+│   │   └── reservation_provider.dart
+│   │
+│   ├── screens/
+│   │   ├── home_screen.dart
+│   │   ├── map_screen.dart
+│   │   ├── login_screen.dart
+│   │   ├── registration_screen.dart
+│   │   ├── profile_screen.dart
+│   │   ├── reservation_screen.dart
+│   │   └── payment_screen.dart
+│   │
+│   ├── widgets/
+│   │   ├── custom_text_field.dart
+│   │   ├── parking_spot_card.dart
+│   │   ├── reservation_card.dart
+│   │   └── loading_indicator.dart
+│   │
+│   └── utils/
+│       ├── constants.dart
+│       ├── validator.dart
+│       └── helper_functions.dart
+│
+├── test/
+│   ├── unit/
+│   ├── widget/
+│   └── integration/
+│
+├── android/
+├── ios/
+├── web/
+│
+├── pubspec.yaml
+├── firebase_options.dart
+└── README.md
